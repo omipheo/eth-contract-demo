@@ -1,0 +1,23 @@
+{
+  "name": "web3",
+  "version": "1.0.0",
+  "private": true,
+  "type": "commonjs",
+  "scripts": {
+    "start": "ts-node src/index.ts",
+    "send-signed-transaction": "ts-node src/3_send_signed_transaction.ts",
+    "create-wallet": "ts-node src/create_wallet.ts",
+    "debug:index": "node --inspect-brk -r ts-node/register src/index.ts",
+    "debug:tx": "node --inspect-brk -r ts-node/register src/3_send_signed_transaction.ts"
+  },
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "ethereumjs-tx": "^2.1.2",
+    "web3": "^4.16.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.9.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.6.3"
+  }
+}
